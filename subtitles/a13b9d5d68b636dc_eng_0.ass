@@ -1,0 +1,77 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:38.77,0:00:42.56,Default,,0,0,0,,{\i1}[narrator] {\i0}<span style="style2">When the yogurt took over,{\i0}\N<span style="style2">we all made the same jokes.{\i0}
+Dialogue: 0,0:00:42.94,0:00:45.69,Default,,0,0,0,,{\i1}"Finally our rulers would have culture.{\i0}
+Dialogue: 0,0:00:46.39,0:00:48.35,Default,,0,0,0,,{\i1}Our society is curdled.{\i0}
+Dialogue: 0,0:00:49.14,0:00:54.10,Default,,0,0,0,,{\i1}Our government is now{\i0}\N{\i1}the cream of the crop," and so on.{\i0}
+Dialogue: 0,0:00:55.02,0:00:58.15,Default,,0,0,0,,{\i1}But, when we weren't laughing about{\i0}\N{\i1}the absurdity of it all,{\i0}
+Dialogue: 0,0:00:58.23,0:01:02.40,Default,,0,0,0,,{\i1}we asked ourselves, "How did we ever get{\i0}\N{\i1}to the point where we were,{\i0}
+Dialogue: 0,0:01:02.48,0:01:05.77,Default,,0,0,0,,{\i1}in fact, ruled by a dairy product?"{\i0}
+Dialogue: 0,0:01:06.98,0:01:10.86,Default,,0,0,0,,{\i1}Oh, as a matter of record,{\i0}\N{\i1}we knew how it happened.{\i0}
+Dialogue: 0,0:01:12.27,0:01:16.40,Default,,0,0,0,,{\i1}Researchers took one of their most{\i0}\N{\i1}computationally advanced strains of DNA{\i0}
+Dialogue: 0,0:01:16.48,0:01:19.40,Default,,0,0,0,,{\i1}and grafted it onto{\i0}\N{\i1}Lactobacillus delbrueckii,{\i0}
+Dialogue: 0,0:01:19.48,0:01:22.11,Default,,0,0,0,,{\i1}commonly used to ferment yogurt.{\i0}
+Dialogue: 0,0:01:22.89,0:01:26.18,Default,,0,0,0,,{\i1}Initial tests appeared to be failures.{\i0}
+Dialogue: 0,0:01:26.64,0:01:31.10,Default,,0,0,0,,{\i1}However, one of the researchers sneaked{\i0}\N{\i1}some of the bacillus out of the lab{\i0}
+Dialogue: 0,0:01:31.19,0:01:33.86,Default,,0,0,0,,{\i1}to use for her homemade yogurt.{\i0}
+Dialogue: 0,0:01:35.10,0:01:40.10,Default,,0,0,0,,{\i1}The night of June 27th,{\i0}<span style="style1"> {\i0}\N<span style="style1">it {\i0}{\i1}became sentient.{\i0}
+Dialogue: 0,0:01:42.89,0:01:44.89,Default,,0,0,0,,{\i1}[yawning]{\i0}
+Dialogue: 0,0:01:48.85,0:01:50.02,Default,,0,0,0,,{\i1}[gasping]{\i0}
+Dialogue: 0,0:02:00.98,0:02:03.81,Default,,0,0,0,,{\i1}The yogurt declared{\i0}\N{\i1}it had arrived at solutions{\i0}
+Dialogue: 0,0:02:03.89,0:02:05.68,Default,,0,0,0,,{\i1}to many of the country's problems.{\i0}
+Dialogue: 0,0:02:07.02,0:02:08.85,Default,,0,0,0,,{\i1}But it wanted payment for that.{\i0}
+Dialogue: 0,0:02:10.14,0:02:11.10,Default,,0,0,0,,{\i1}We.{\i0}
+Dialogue: 0,0:02:11.81,0:02:12.69,Default,,0,0,0,,{\i1}Want.{\i0}
+Dialogue: 0,0:02:14.39,0:02:15.39,Default,,0,0,0,,{\i1}Ohio.{\i0}
+Dialogue: 0,0:02:22.23,0:02:24.23,Default,,0,0,0,,{\i1}[everyone laughs]{\i0}
+Dialogue: 0,0:02:26.60,0:02:29.89,Default,,0,0,0,,{\i1}That's fine, we will just go to China.{\i0}
+Dialogue: 0,0:02:30.31,0:02:32.02,Default,,0,0,0,,{\i1}They promised us a whole province.{\i0}
+Dialogue: 0,0:02:32.98,0:02:34.98,Default,,0,0,0,,{\i1}[president chuckles slowly]{\i0}
+Dialogue: 0,0:02:37.85,0:02:40.39,Default,,0,0,0,,{\i1}[narrator] {\i0}<span style="style2">The yogurt {\i0}\N<span style="style2">was crafty and shrewd...{\i0}
+Dialogue: 0,0:02:40.52,0:02:43.35,Default,,0,0,0,,{\i1}and got a century-long lease on Ohio{\i0}
+Dialogue: 0,0:02:43.44,0:02:47.57,Default,,0,0,0,,{\i1}with the promise that it would respect{\i0}\N{\i1}the human and constitutional rights{\i0}
+Dialogue: 0,0:02:47.64,0:02:50.06,Default,,0,0,0,,{\i1}of those who lived within its borders.{\i0}
+Dialogue: 0,0:02:50.14,0:02:52.14,Default,,0,0,0,,{\i1}[electronic humming]{\i0}
+Dialogue: 0,0:02:52.60,0:02:55.89,Default,,0,0,0,,{\i1}There it kept evolving, and soon,{\i0}
+Dialogue: 0,0:02:55.98,0:02:58.31,Default,,0,0,0,,{\i1}it handed over a complex formula{\i0}
+Dialogue: 0,0:02:58.39,0:03:02.77,Default,,0,0,0,,{\an8}{\i1}to eradicate the national debt{\i0}\N{\i1}within one year.{\i0}
+Dialogue: 0,0:03:04.35,0:03:06.02,Default,,0,0,0,,{\i1}[yogurt] Follow it exactly.{\i0}
+Dialogue: 0,0:03:06.10,0:03:08.73,Default,,0,0,0,,{\i1}Any deviation will bring{\i0}\N{\i1}complete economic ruin.{\i0}
+Dialogue: 0,0:03:09.35,0:03:10.56,Default,,0,0,0,,{\i1}We will.{\i0}
+Dialogue: 0,0:03:10.85,0:03:14.73,Default,,0,0,0,,{\i1}[narrator] {\i0}<span style="style2">Naturally, the politicians{\i0}\N<span style="style2">didn't follow instruction.{\i0}
+Dialogue: 0,0:03:14.81,0:03:18.14,Default,,0,0,0,,{\i1}Within six months,{\i0}\N{\i1}the global economy collapsed.{\i0}
+Dialogue: 0,0:03:18.64,0:03:20.52,Default,,0,0,0,,{\i1}I am going to eat your little toes.{\i0}
+Dialogue: 0,0:03:20.60,0:03:22.81,Default,,0,0,0,,{\i1}-[narrator]{\i0}<span style="style2"> Only Ohio remained unscathed.{\i0}\N<span style="style2">-{\i0}{\i1}[baby laughs]{\i0}
+Dialogue: 0,0:03:30.27,0:03:32.77,Default,,0,0,0,,{\i1}[yogurt] We told you not to deviate{\i0}\N{\i1}from the plan.{\i0}
+Dialogue: 0,0:03:33.35,0:03:36.18,Default,,0,0,0,,{\i1}Your experts are too close{\i0}\N{\i1}to the problem to solve it.{\i0}
+Dialogue: 0,0:03:36.69,0:03:38.86,Default,,0,0,0,,{\i1}Any. Human. Is.{\i0}
+Dialogue: 0,0:03:45.81,0:03:48.31,Default,,0,0,0,,{\i1}[narrator] {\i0}<span style="style2">The government declared {\i0}\N<span style="style2">martial law,{\i0}
+Dialogue: 0,0:03:48.39,0:03:51.22,Default,,0,0,0,,{\i1}and gave the yogurt{\i0}\N{\i1}supreme executive power.{\i0}
+Dialogue: 0,0:03:52.39,0:03:56.27,Default,,0,0,0,,{\i1}Of course, some people{\i0}\N{\i1}weren't pleased at first.{\i0}
+Dialogue: 0,0:03:56.35,0:03:59.02,Default,,0,0,0,,{\i1}[crowd yells] Down with yogurt, down--{\i0}
+Dialogue: 0,0:03:59.10,0:04:00.56,Default,,0,0,0,,{\an8}{\i1}The anti-government demonstrators--{\i0}
+Dialogue: 0,0:04:00.69,0:04:02.69,Default,,0,0,0,,{\i1}[erratic electronic music plays]{\i0}
+Dialogue: 0,0:04:10.44,0:04:15.90,Default,,0,0,0,,{\i1}[narrator] {\i0}<span style="style2">Now, ten years later,{\i0}\N<span style="style2">humanity is happy, healthy, and wealthy.{\i0}
+Dialogue: 0,0:04:16.31,0:04:20.48,Default,,0,0,0,,{\i1}No one argues with the yogurt,{\i0}\N{\i1}no one tweaks its formulas.{\i0}
+Dialogue: 0,0:04:20.77,0:04:24.06,Default,,0,0,0,,{\i1}That's how it happened,{\i0}\N{\i1}but we still ask ourselves,{\i0}
+Dialogue: 0,0:04:24.14,0:04:27.68,Default,,0,0,0,,{\i1}if the yogurt was smart enough{\i0}\N{\i1}to solve our debt problem,{\i0}
+Dialogue: 0,0:04:27.77,0:04:32.02,Default,,0,0,0,,{\i1}wasn't it also smart enough to realize{\i0}\N{\i1}that human intellectual vanity{\i0}
+Dialogue: 0,0:04:32.10,0:04:35.60,Default,,0,0,0,,{\i1}would keep us from{\i0}\N{\i1}following the formula exactly?{\i0}
+Dialogue: 0,0:04:36.77,0:04:37.90,Default,,0,0,0,,{\i1}Then there's this.{\i0}
+Dialogue: 0,0:04:37.98,0:04:40.77,Default,,0,0,0,,{\i1}-In the past several weeks, the yogurt...{\i0}\N<span style="style1">-[rocket engines blasting]{\i0}
+Dialogue: 0,0:04:40.85,0:04:43.64,Default,,0,0,0,,{\i1}...has initiated several space launches.{\i0}
+Dialogue: 0,0:04:44.19,0:04:46.57,Default,,0,0,0,,{\i1}Life from earth is going to the stars,{\i0}
+Dialogue: 0,0:04:46.64,0:04:50.02,Default,,0,0,0,,{\i1}it just may not be human life.{\i0}
+Dialogue: 0,0:04:51.60,0:04:55.18,Default,,0,0,0,,{\i1}What happens if the yogurt{\i0}\N{\i1}goes to the stars without us?{\i0}
+Dialogue: 0,0:04:55.64,0:05:00.64,Default,,0,0,0,,{\i1}What happens if it goes{\i0}\N{\i1}and leaves us behind, forever?{\i0}
